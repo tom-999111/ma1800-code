@@ -15,15 +15,15 @@ https://tom-999111.github.io/ma1800-code/week-06
 
 https://tom-999111.github.io/ma1800-code/week-05-gif
 
-https://tom-999111.github.io/ma1800-code/ma1800-week04-starter
+https://tom-999111.github.io/ma1800-code/ma1800-week-04-starter
 
-https://tom-999111.github.io/ma1800-code/ma1800-week04-starter-0
+https://tom-999111.github.io/ma1800-code/ma1800-week-04-starter-0
 
-https://tom-999111.github.io/ma1800-code/ma1800-week03-starter
+https://tom-999111.github.io/ma1800-code/ma1800-week-03-starter
 
-https://tom-999111.github.io/ma1800-code/ma1800-week02-starter
+https://tom-999111.github.io/ma1800-code/ma1800-week-02-starter
 
-https://tom-999111.github.io/ma1800-code/ma1800-week01-starter
+https://tom-999111.github.io/ma1800-code/ma1800-week-01-starter
 
 https://tom-999111.github.io/ma1800-code/week10
 
